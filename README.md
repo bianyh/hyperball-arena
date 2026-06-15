@@ -2,6 +2,24 @@
 
 二次元超能力小球随机模拟短视频工具。角色以真实头像进入 9:16 Canvas 斗场，双方按随机骰子发动技能，碰撞扣血，技能会命中、落空、连击、残血或 K.O.。录制画布保留必要文字：顶部显示角色名、血条和当前招式，左右边缘显示双方出招，下方显示简短战斗解释，最终胜利画面显示 K.O. 结果；这些文字避开小球碰撞的中心游戏区域。爆点反馈主要靠能量尾迹、粒子、力场、震屏、屏幕光脉冲和终局头像对峙完成。工具侧栏仍会统计本局看点，包括胜者、最高伤害、最高连击、爆点次数、碰撞伤害、爆点指数和推荐发布钩子，可以导出本地转码后的 QQ 兼容 MP4 视频、封面 PNG 和发布素材。
 
+## Preview
+
+桌面工作台会同时展示 9:16 Canvas 斗场、角色选择、成片时长、精选爆点局、全局爆款池和录制/导出入口。
+
+![HyperBall Arena desktop studio overview](docs/images/desktop-overview.png)
+
+竖屏画布会保留短视频成片需要的角色名、血条、出招、战况摘要和终局封面感。
+
+<p align="center">
+  <img src="docs/images/vertical-cover.png" alt="HyperBall Arena vertical cover output" width="360">
+</p>
+
+不同角色组合会使用各自的头像、配色、资源机制和技能特效。
+
+| 蝴蝶忍 VS Saber | 丛雨 VS 御坂美琴 |
+| --- | --- |
+| ![Shinobu versus Saber duel](docs/images/duel-shinobu-saber.png) | ![Murasame versus Misaka duel](docs/images/duel-murasame-misaka.png) |
+
 ## Run
 
 ```powershell
